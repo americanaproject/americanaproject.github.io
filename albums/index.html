@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Albums | The Americana Project</title>
+    <meta name="description" content="Albums by The Americana Project: White Water (Swift River) and Just Such A Night (Maple Ridge). Hear a one-minute preview of every track, then buy or gift the songs at Sweet Music Studio." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" />
+    <link rel="stylesheet" href="../hark.css" />
+    <style>
+      .x-albums { display: grid; gap: 28px; }
+      .x-album { display: grid; grid-template-columns: 260px minmax(0, 1fr); gap: 24px; padding: 18px; border-radius: var(--r-l); background: var(--fill-tertiary); scroll-margin-top: 80px; }
+      .x-album__art { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r-m); }
+      .x-album__body { display: flex; flex-direction: column; gap: 10px; }
+      .x-album__body h2 { margin: 0; }
+      .x-album__body p { margin: 0; }
+      .x-album__when, .x-note { font: var(--type-small); color: var(--text-secondary); }
+      .x-tracks { list-style: none; margin: 4px 0; padding: 0; }
+      .x-tr { display: grid; grid-template-columns: 32px 24px minmax(0,1fr) auto auto; gap: 10px; align-items: center; padding: 6px 0; border-bottom: 1px solid var(--separator, rgba(0,0,0,.08)); }
+      .x-tr__n, .x-tr__d { font: var(--type-small); color: var(--text-secondary); font-variant-numeric: tabular-nums; }
+      .x-tr__b { font: var(--type-small); white-space: nowrap; }
+      .x-play { width: 28px; height: 28px; border-radius: 50%; border: 1px solid currentColor; background: transparent; color: inherit; cursor: pointer; font-size: 11px; line-height: 1; padding: 0; }
+      .x-play.on { background: #2e6b4f; color: #fff; border-color: #2e6b4f; }
+      .x-back { display: inline-block; margin: 8px 0 0; }
+      @media (max-width: 699px) { .x-album { grid-template-columns: 1fr; } }
+    </style>
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="section" id="albums" data-nav="Albums">
+          <div class="head">
+            <p class="head__eyebrow">Listen &amp; buy</p>
+            <h1>Albums</h1>
+            <p class="head__sub">Two albums from The Americana Project's core players, recorded under the band's earlier names. Hear a minute of any track, then buy or gift the songs at Sweet Music Studio.</p>
+            <a class="link x-back" href="../">← Back to The Americana Project</a>
+          </div>
+          <div class="x-albums">
+        <article class="x-album" id="white-water">
+          <img class="x-album__art" src="covers/white-water.jpg" alt="White Water album cover" />
+          <div class="x-album__body">
+            <p class="x-album__when">Swift River · 1997–1998 · 8 tracks · 29:41</p>
+            <h2>White Water</h2>
+            <p>The Americana Project&#x27;s all-original bluegrass lineup of the late 1990s, with Adam Sweet mostly on mandolin. Eight original songs and instrumentals, from the rainy-road homesickness of Hard Cold Rain to the bright dash of Squirrel&#x27;s Run.</p>
+            <ol class="x-tracks">
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/baby-mine.mp3" aria-label="Play a one-minute preview of Baby Mine">▶</button><span class="x-tr__n">1</span><span class="x-tr__t">Baby Mine</span><span class="x-tr__d">3:06</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#baby-mine" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/hard-cold-rain.mp3" aria-label="Play a one-minute preview of Hard Cold Rain">▶</button><span class="x-tr__n">2</span><span class="x-tr__t">Hard Cold Rain</span><span class="x-tr__d">3:22</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#hard-cold-rain" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/im-not-the-man.mp3" aria-label="Play a one-minute preview of I&#x27;m Not The Man">▶</button><span class="x-tr__n">3</span><span class="x-tr__t">I&#x27;m Not The Man</span><span class="x-tr__d">3:17</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#im-not-the-man" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/white-water.mp3" aria-label="Play a one-minute preview of White Water">▶</button><span class="x-tr__n">4</span><span class="x-tr__t">White Water</span><span class="x-tr__d">3:28</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#white-water" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/squirrels-run.mp3" aria-label="Play a one-minute preview of Squirrel&#x27;s Run">▶</button><span class="x-tr__n">5</span><span class="x-tr__t">Squirrel&#x27;s Run</span><span class="x-tr__d">3:27</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#squirrels-run" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/take-me-down.mp3" aria-label="Play a one-minute preview of Take Me Down">▶</button><span class="x-tr__n">6</span><span class="x-tr__t">Take Me Down</span><span class="x-tr__d">4:25</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#take-me-down" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/the-grudge-swift-river.mp3" aria-label="Play a one-minute preview of The Grudge">▶</button><span class="x-tr__n">7</span><span class="x-tr__t">The Grudge</span><span class="x-tr__d">4:45</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#the-grudge-swift-river" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/trial-by-fire.mp3" aria-label="Play a one-minute preview of Trial By Fire">▶</button><span class="x-tr__n">8</span><span class="x-tr__t">Trial By Fire</span><span class="x-tr__d">3:50</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#trial-by-fire" target="_blank" rel="noopener">Buy $4</a></li>
+            </ol>
+            <p class="x-note">Every track is $4 at Sweet Music Studio. Press ▶ for a one-minute preview.</p>
+            <div class="links">
+              <a class="btn" href="https://sweetmusicstudio.com/catalog.html#white-water" target="_blank" rel="noopener">Buy the songs</a>
+              <a class="btn" href="https://sweetmusicstudio.com/catalog.html#gift-white-water" target="_blank" rel="noopener">Give as a gift</a>
+            </div>
+          </div>
+        </article>
+        <article class="x-album" id="just-such-a-night">
+          <img class="x-album__art" src="covers/just-such-a-night.jpg" alt="Just Such A Night album cover" />
+          <div class="x-album__body">
+            <p class="x-album__when">Maple Ridge · 1989–2001 · 10 tracks · 35:14</p>
+            <h2>Just Such A Night</h2>
+            <p>The Americana Project&#x27;s roots: the Western Massachusetts band that played parties, festivals and fairs for more than a decade. Ten tracks of bluegrass, fiddle tunes and old favorites, with Adam Sweet on fiddle and mandolin.</p>
+            <ol class="x-tracks">
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/colleen-malone.mp3" aria-label="Play a one-minute preview of Colleen Malone">▶</button><span class="x-tr__n">1</span><span class="x-tr__t">Colleen Malone</span><span class="x-tr__d">2:43</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#colleen-malone" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/brunhilds-request.mp3" aria-label="Play a one-minute preview of Brunhild&#x27;s Request">▶</button><span class="x-tr__n">2</span><span class="x-tr__t">Brunhild&#x27;s Request</span><span class="x-tr__d">3:18</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#brunhilds-request" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/come-hither-to-go-yonder.mp3" aria-label="Play a one-minute preview of Come Hither to Go Yonder">▶</button><span class="x-tr__n">3</span><span class="x-tr__t">Come Hither to Go Yonder</span><span class="x-tr__d">2:05</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#come-hither-to-go-yonder" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/just-such-a-night.mp3" aria-label="Play a one-minute preview of Just Such A Night">▶</button><span class="x-tr__n">4</span><span class="x-tr__t">Just Such A Night</span><span class="x-tr__d">2:00</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#just-such-a-night" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/flowers-of-edinburgh.mp3" aria-label="Play a one-minute preview of Flowers of Edinburgh">▶</button><span class="x-tr__n">5</span><span class="x-tr__t">Flowers of Edinburgh</span><span class="x-tr__d">6:05</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#flowers-of-edinburgh" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/maidens-prayer-louise.mp3" aria-label="Play a one-minute preview of Maiden&#x27;s Prayer / Louise">▶</button><span class="x-tr__n">6</span><span class="x-tr__t">Maiden&#x27;s Prayer / Louise</span><span class="x-tr__d">4:33</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#maidens-prayer-louise" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/growling-and-grumbling.mp3" aria-label="Play a one-minute preview of Growling &amp; Grumbling">▶</button><span class="x-tr__n">7</span><span class="x-tr__t">Growling &amp; Grumbling</span><span class="x-tr__d">3:22</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#growling-and-grumbling" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/the-hobo-song.mp3" aria-label="Play a one-minute preview of The Hobo Song">▶</button><span class="x-tr__n">8</span><span class="x-tr__t">The Hobo Song</span><span class="x-tr__d">4:53</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#the-hobo-song" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/the-grudge-maple-ridge.mp3" aria-label="Play a one-minute preview of The Grudge">▶</button><span class="x-tr__n">9</span><span class="x-tr__t">The Grudge</span><span class="x-tr__d">3:12</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#the-grudge-maple-ridge" target="_blank" rel="noopener">Buy $4</a></li>
+              <li class="x-tr"><button class="x-play" type="button" data-src="audio/the-letter.mp3" aria-label="Play a one-minute preview of The Letter">▶</button><span class="x-tr__n">10</span><span class="x-tr__t">The Letter</span><span class="x-tr__d">3:02</span><a class="link x-tr__b" href="https://sweetmusicstudio.com/catalog.html#the-letter" target="_blank" rel="noopener">Buy $4</a></li>
+            </ol>
+            <p class="x-note">Every track is $4 at Sweet Music Studio. Press ▶ for a one-minute preview.</p>
+            <div class="links">
+              <a class="btn" href="https://sweetmusicstudio.com/catalog.html#colleen-malone" target="_blank" rel="noopener">Buy the songs</a>
+              <a class="btn" href="https://sweetmusicstudio.com/catalog.html#gift-colleen-malone" target="_blank" rel="noopener">Give as a gift</a>
+            </div>
+          </div>
+        </article>
+          </div>
+          <div class="links" style="margin-top:20px">
+            <a class="btn" href="../songs/">All our songs</a>
+            <a class="btn" href="https://sweetmusicstudio.com/catalog.html" target="_blank" rel="noopener">Sweet Music Studio catalog</a>
+            <a class="btn" href="../#contact">Book the band</a>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p class="x-foot-brand">The Americana Project · Granby, MA ·
+          <a class="link" href="../">Home</a> ·
+          <a class="link" href="../songs/">Songs</a> ·
+          <a class="link" href="https://sweetmusicstudio.com" target="_blank" rel="noopener">Sweet Music Studio</a>
+        </p>
+        <nav aria-label="Back to sections" data-auto></nav>
+      </footer>
+    </div>
+    <script src="../hark.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("beforeend", '<a href="../">Home</a><a href="../songs/">Songs</a>'); });
+        var audio = new Audio(), cur = null;
+        function stop() { audio.pause(); if (cur) { cur.classList.remove("on"); cur.textContent = "▶"; } cur = null; }
+        audio.addEventListener("ended", stop);
+        document.querySelectorAll(".x-play").forEach(function (b) {
+          b.addEventListener("click", function () {
+            if (cur === b) { stop(); return; }
+            stop(); audio.src = b.getAttribute("data-src"); audio.play(); cur = b; b.classList.add("on"); b.textContent = "❚❚";
+          });
+        });
+      });
+    </script>
+  </body>
+</html>
