@@ -230,6 +230,7 @@
           <a class="link" href="songs/">Songs</a> ·
           <a class="link" href="https://sweetmusicstudio.com/catalog.html" target="_blank" rel="noopener">Buy at Sweet Music Studio</a> ·
           <a class="link" href="bands/">For Bands</a> ·
+          <a class="link" href="blog/">Blog</a> ·
           <a class="link" href="https://soundcloud.com/americanaproject" target="_blank" rel="noopener">SoundCloud</a>
         </p>
         <nav aria-label="Back to sections" data-auto></nav>
@@ -242,7 +243,7 @@
         document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) {
           var first = n.querySelector('a[data-for="listen"]');
           if (first) first.insertAdjacentHTML("afterend", extra); else n.insertAdjacentHTML("beforeend", extra);
-          n.insertAdjacentHTML("beforeend", '<a href="bands/">For Bands</a>');
+          n.insertAdjacentHTML("beforeend", '<a href="bands/">For Bands</a><a href="blog/">Blog</a>');
         });
       });
     </script>

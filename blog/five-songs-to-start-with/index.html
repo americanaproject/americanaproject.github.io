@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Five songs to start with | The Americana Project</title>
+    <meta name="description" content="New to The Americana Project? Start here." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" />
+    <link rel="stylesheet" href="../../hark.css" />
+    <style>
+      .x-prose { max-width: 68ch; display: grid; gap: 14px; font-size: var(--size-prose); }
+      .x-prose p, .x-prose ol, .x-prose ul, .x-prose h2 { margin: 0; }
+      .x-prose h2 { font: var(--type-heading); margin-top: 10px; }
+      .x-prose ol, .x-prose ul { padding-left: 1.4em; display: grid; gap: 6px; }
+      .x-cover { width: 100%; max-width: 420px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r-l); }
+      .x-box { max-width: 68ch; display: grid; gap: 12px; padding: 20px; border-radius: var(--r-l); background: var(--fill-tertiary); margin-top: 24px; }
+      .x-box h3 { font: var(--type-heading); margin: 0; }
+      .x-box p { margin: 0; }
+      .x-posts { display: grid; gap: 20px; max-width: 68ch; }
+      .x-post { display: grid; grid-template-columns: 120px minmax(0,1fr); gap: 16px; padding: 16px; border-radius: var(--r-l); background: var(--fill-tertiary); }
+      .x-post img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r-m); }
+      .x-post h2 { font: var(--type-heading); margin: 0 0 6px; }
+      .x-post p { margin: 0; }
+      .x-sign { font-style: italic; }
+      .x-back { display: inline-block; margin: 8px 0 0; }
+      @media (max-width: 599px) { .x-post { grid-template-columns: 1fr; } }
+    </style>
+    <link rel="icon" href="../../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../../favicon-32.png">
+    <link rel="apple-touch-icon" href="../../apple-touch-icon.png">
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="section" id="post" data-nav="Post">
+          <div class="head">
+            <p class="head__eyebrow">Blog</p>
+            <h1>Five songs to start with</h1>
+            <p class="head__sub">New to The Americana Project? Start here.</p>
+            <a class="link x-back" href="../">← All posts</a>
+          </div>
+          <img class="x-cover" src="../../americana-hero.jpg" alt="The Americana Project, four players outdoors with fiddle, guitar and bass" />
+          <div class="x-prose" style="margin-top:20px">
+<p>Our songs page has a lot on it, and it keeps growing. Since 2025 we've been recording new original songs about Western Mass towns and people, local heroes, the Quabbin Valley, science and the holidays. If you don't know where to begin, here are five.</p>
+<h2>1. Little Food Bank</h2>
+<p>A young girl feeds her neighbors. <a class="link" href="../../songs/#little-food-bank">Listen to Little Food Bank</a>.</p>
+<h2>2. Red Fire Farm Renewal</h2>
+<p>Neighbors rally after a farm fire. <a class="link" href="../../songs/#red-fire-farm-renewal">Listen to Red Fire Farm Renewal</a>.</p>
+<h2>3. Northern Lights</h2>
+<p>Northern lights over Granby fields. <a class="link" href="../../songs/#northern-lights">Listen to Northern Lights</a>.</p>
+<h2>4. The Last Dance at Enfield</h2>
+<p>A Quabbin Valley project song, sung with Quabbin Valley Folk, about the Quabbin Reservoir and the four towns drowned to build it. <a class="link" href="../../songs/#the-last-dance-at-enfield">Listen to The Last Dance at Enfield</a>.</p>
+<h2>5. Hard Cold Rain</h2>
+<p>From further back: Swift River's <em>White Water</em> album, recorded in 1997 and 1998. Memories of home on rainy roads. <a class="link" href="../../songs/#hard-cold-rain">Listen to Hard Cold Rain</a>.</p>
+<p>You can play every one of these right on the songs page. If one sticks with you, buying it is the best way to support the band and help us keep recording.</p>
+<p class="x-sign">Adam Sweet</p>
+          </div>
+          <div class="x-box">
+              <h3>Hear it and buy it</h3>
+              <p>Every album track has a free one-minute preview on the albums page, and every track is $4 at Sweet Music Studio.</p>
+              <div class="links">
+                <a class="btn" href="../../albums/">Hear the album previews</a>
+                <a class="btn" href="../../songs/">All our songs</a>
+                <a class="btn" href="https://sweetmusicstudio.com/catalog.html" target="_blank" rel="noopener">Buy at Sweet Music Studio</a>
+              </div>
+            </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p class="x-foot-brand">The Americana Project · Granby, MA ·
+          <a class="link" href="../../">Home</a> ·
+          <a class="link" href="../../albums/">Albums</a> ·
+          <a class="link" href="../../songs/">Songs</a> ·
+          <a class="link" href="../../blog/">Blog</a> ·
+          <a class="link" href="https://sweetmusicstudio.com/catalog.html" target="_blank" rel="noopener">Buy at Sweet Music Studio</a> ·
+          <a class="link" href="../../bands/">For Bands</a>
+        </p>
+        <nav aria-label="Back to sections" data-auto></nav>
+      </footer>
+    </div>
+    <script src="../../hark.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () { document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("beforeend", '<a href="../../">Home</a><a href="../../albums/">Albums</a><a href="../../songs/">Songs</a><a href="../">Blog</a>'); }); });
+    </script>
+  </body>
+</html>

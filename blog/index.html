@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Blog | The Americana Project</title>
+    <meta name="description" content="Stories behind The Americana Project's songs and albums, with links to hear and buy them." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400&display=swap" />
+    <link rel="stylesheet" href="../hark.css" />
+    <style>
+      .x-prose { max-width: 68ch; display: grid; gap: 14px; font-size: var(--size-prose); }
+      .x-prose p, .x-prose ol, .x-prose ul, .x-prose h2 { margin: 0; }
+      .x-prose h2 { font: var(--type-heading); margin-top: 10px; }
+      .x-prose ol, .x-prose ul { padding-left: 1.4em; display: grid; gap: 6px; }
+      .x-cover { width: 100%; max-width: 420px; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r-l); }
+      .x-box { max-width: 68ch; display: grid; gap: 12px; padding: 20px; border-radius: var(--r-l); background: var(--fill-tertiary); margin-top: 24px; }
+      .x-box h3 { font: var(--type-heading); margin: 0; }
+      .x-box p { margin: 0; }
+      .x-posts { display: grid; gap: 20px; max-width: 68ch; }
+      .x-post { display: grid; grid-template-columns: 120px minmax(0,1fr); gap: 16px; padding: 16px; border-radius: var(--r-l); background: var(--fill-tertiary); }
+      .x-post img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: var(--r-m); }
+      .x-post h2 { font: var(--type-heading); margin: 0 0 6px; }
+      .x-post p { margin: 0; }
+      .x-sign { font-style: italic; }
+      .x-back { display: inline-block; margin: 8px 0 0; }
+      @media (max-width: 599px) { .x-post { grid-template-columns: 1fr; } }
+    </style>
+    <link rel="icon" href="../favicon.ico" sizes="any">
+    <link rel="icon" type="image/png" sizes="32x32" href="../favicon-32.png">
+    <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  </head>
+  <body>
+    <div class="page" id="top">
+      <header class="nav glass" data-auto></header>
+      <main class="main">
+        <section class="section" id="blog" data-nav="Blog">
+          <div class="head">
+            <p class="head__eyebrow">Blog</p>
+            <h1>Stories behind the songs</h1>
+            <p class="head__sub">Notes on The Americana Project's albums and songs, with links to hear and buy them.</p>
+            <a class="link x-back" href="../">← Back to The Americana Project</a>
+          </div>
+          <div class="x-posts">
+            <article class="x-post">
+              <a href="story-behind-white-water/"><img src="../albums/covers/white-water.jpg" alt="White Water album cover" loading="lazy" /></a>
+              <div><h2><a class="link" href="story-behind-white-water/">The story behind White Water</a></h2><p>Swift River&#x27;s all-original bluegrass album from 1997–1998, now online.</p></div>
+            </article>
+            <article class="x-post">
+              <a href="just-such-a-night/"><img src="../albums/covers/just-such-a-night.jpg" alt="Just Such A Night album cover" loading="lazy" /></a>
+              <div><h2><a class="link" href="just-such-a-night/">Just Such A Night: Maple Ridge&#x27;s bluegrass album, now online</a></h2><p>Ten tracks of bluegrass, fiddle tunes and old favorites from the band The Americana Project grew out of.</p></div>
+            </article>
+            <article class="x-post">
+              <a href="five-songs-to-start-with/"><img src="../americana-hero.jpg" alt="The Americana Project, four players outdoors with fiddle, guitar and bass" loading="lazy" /></a>
+              <div><h2><a class="link" href="five-songs-to-start-with/">Five songs to start with</a></h2><p>New to The Americana Project? Start here.</p></div>
+            </article>
+          </div>
+        </section>
+      </main>
+      <footer class="foot">
+        <p class="x-foot-brand">The Americana Project · Granby, MA ·
+          <a class="link" href="../">Home</a> ·
+          <a class="link" href="../albums/">Albums</a> ·
+          <a class="link" href="../songs/">Songs</a> ·
+          <a class="link" href="../blog/">Blog</a> ·
+          <a class="link" href="https://sweetmusicstudio.com/catalog.html" target="_blank" rel="noopener">Buy at Sweet Music Studio</a> ·
+          <a class="link" href="../bands/">For Bands</a>
+        </p>
+        <nav aria-label="Back to sections" data-auto></nav>
+      </footer>
+    </div>
+    <script src="../hark.js"></script>
+    <script>
+      document.addEventListener("DOMContentLoaded", function () { document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("beforeend", '<a href="../">Home</a><a href="../albums/">Albums</a><a href="../songs/">Songs</a>'); }); });
+    </script>
+  </body>
+</html>
