@@ -122,8 +122,7 @@
               <label><input type="checkbox" id="f-consent" name="Consent" value="The Americana Project may email me gig requests" required /> The Americana Project may email me gig requests. <span class="x-req">*</span></label>
             </div></div>
             <p class="x-err" id="form-err" hidden>Please pick at least one region and one gig type.</p>
-            <p class="x-err" id="form-fail" hidden>We couldn't send the form just now. Your email app should open with your details filled in; just press send. If it doesn't, email <a class="link" href="mailto:americanaproject@mm.st?subject=Band%20registration">americanaproject@mm.st</a>.</p>
-            <button class="btn" type="submit" id="f-submit">Register my band</button>
+                        <button class="btn" type="submit" id="f-submit">Register my band</button>
             <p class="x-hint">Trouble with the form? Email your details to <a class="link" id="f-mailto" href="mailto:americanaproject@mm.st?subject=Band%20registration">americanaproject@mm.st</a>.</p>
           </form>
           <div class="x-box x-done" id="form-done" hidden role="status">
@@ -197,23 +196,20 @@
           var ok = f.querySelector('#g-region input:checked') && f.querySelector('#g-gigs input:checked');
           document.getElementById("form-err").hidden = !!ok;
           if (!ok) { e.preventDefault(); return; }
-          if (f.querySelector('input[name="_honey"]').value) { e.preventDefault(); return; }
-          if (!window.fetch) return; // old browsers: plain POST to FormSubmit
-          e.preventDefault();
-          var rec = collect();
-          btn.disabled = true; btn.textContent = "Sending…";
-          fetch("https://formsubmit.co/ajax/" + TO, {
-            method: "POST",
-            headers: { "Content-Type": "application/json", "Accept": "application/json" },
-            body: JSON.stringify(rec)
-          }).then(function (r) { return r.json(); }).then(function (j) {
-            if (j && (j.success === true || j.success === "true")) { done(); return; }
-            throw new Error((j && j.message) || "not sent");
-          }).catch(function () {
-            btn.disabled = false; btn.textContent = "Register my band";
-            document.getElementById("form-fail").hidden = false;
-            window.location.href = mailto(rec);
+          // Send each checkbox group as one line, then let the form post to FormSubmit normally.
+          ["Region served", "Gig types"].forEach(function (name) {
+            var boxes = [].slice.call(f.querySelectorAll('input[type=checkbox][name="' + name + '"]'));
+            var vals = boxes.filter(function (x) { return x.checked; }).map(function (x) { return x.value; });
+            boxes.forEach(function (x) { x.removeAttribute("name"); x.setAttribute("data-name", name); });
+            var h = document.createElement("input"); h.type = "hidden"; h.name = name; h.value = vals.join(", "); f.appendChild(h);
           });
+          btn.textContent = "Sending…";
+        });
+        // Coming back with the browser's Back button: restore the checkbox names.
+        window.addEventListener("pageshow", function () {
+          [].slice.call(f.querySelectorAll("input[data-name]")).forEach(function (x) { x.name = x.getAttribute("data-name"); });
+          [].slice.call(f.querySelectorAll('input[type=hidden][name="Region served"], input[type=hidden][name="Gig types"]')).forEach(function (x) { x.remove(); });
+          btn.textContent = "Register my band";
         });
       })();
     </script>
