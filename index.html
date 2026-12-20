@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>The Americana Project: Bluegrass and Country Music for Your Event</title>
-    <meta name="description" content="The Americana Project: Adam Sweet's acoustic bluegrass and country band from Granby, Massachusetts. Wedding dinners and receptions, parties, cookouts, barn dances, square dances and contradances with our own caller. Based in western Massachusetts since 2000, playing anywhere in the Northeast." />
+    <title>The Americana Project: Bluegrass and Country Recordings from Granby, MA</title>
+    <meta name="description" content="The Americana Project: Adam Sweet's acoustic bluegrass and country band from Granby, Massachusetts. Hear one-minute previews of the albums White Water and Just Such A Night, listen to original songs about western Massachusetts, and buy the recordings at Sweet Music Studio." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -58,6 +58,15 @@
       .x-hero .hero__img { height: auto !important; aspect-ratio: 3 / 1; bottom: auto !important; object-position: 50% 50% !important; -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent); }
       .x-hero .hero__copy { padding-top: calc(33.333% - 40px) !important; }
       @media (max-width: 599px) { .x-hero .hero__copy { padding-top: calc(33.333% - 8px) !important; } }
+      .x-albs { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 20px; }
+      .x-alb { margin: 0; border-radius: var(--r-l); overflow: hidden; background: var(--fill-tertiary); display: flex; flex-direction: column; }
+      .x-alb > a img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+      .x-alb__body { padding: 16px 18px 18px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+      .x-alb__body h3 { font: var(--type-heading); margin: 0; }
+      .x-alb__body p { margin: 0; }
+      .x-alb__when { font: var(--type-small); color: var(--text-secondary); }
+      .x-alb .links { margin-top: auto; }
+      .x-hero-links { margin-top: 16px; }
     </style>
   <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -71,64 +80,65 @@
           <img class="hero__img" src="americana-hero.jpg" alt="The Americana Project, four players outdoors with fiddle, guitar and bass" />
           <div class="hero__copy">
             <img class="x-hero-logo" src="americana-logo-360.png" alt="The Americana Project logo" width="160" height="160" />
-            <p class="hero__eyebrow">Bluegrass and country for your event</p>
+            <p class="hero__eyebrow">Bluegrass and country recordings</p>
             <h1>The Americana Project</h1>
             <p class="hero__sub">Celebrating American roots music through folk, bluegrass, and songcraft. Connecting past and present through story and sound.</p>
-            <p class="hero__meta">An acoustic bluegrass and country band from Granby, MA, with Adam Sweet on fiddle and mandolin</p>
+            <p class="hero__meta">Two albums and a growing catalog of original songs from Granby, MA, with Adam Sweet on fiddle and mandolin. Listen free, then buy the tracks you love.</p>
+            <div class="links x-hero-links">
+              <a class="btn" href="albums/">Hear the albums</a>
+              <a class="btn" href="songs/">All our songs</a>
+            </div>
           </div>
         </section>
-        <aside class="callout" aria-label="Check your date">
-          <p class="callout__head">Check your date</p>
-          <p class="callout__lead"><strong>Is your day free?</strong> Email us your date and venue.</p>
-          <a class="btn" href="mailto:americanaproject@mm.st?subject=Booking%20inquiry">Email us</a>
+        <aside class="callout" aria-label="Now online">
+          <p class="callout__head">Now online</p>
+          <p class="callout__lead"><strong>Two bluegrass albums.</strong> Hear a one-minute preview of every track, then buy at Sweet Music Studio.</p>
+          <a class="btn" href="albums/">Listen &amp; buy</a>
         </aside>
-
-        <section class="section" id="about" data-nav="About">
-          <div class="head">
-            <p class="head__eyebrow">About the band</p>
-            <h2>We're not here to put on a show; we're here to serve the occasion.</h2>
-          </div>
-          <div class="prose">
-            <p>The Americana Project is Adam Sweet's acoustic bluegrass and country band from Granby, Massachusetts, serving western Massachusetts since 2000. The band grew out of Maple Ridge Bluegrass, Adam's band from 1989 to 2001, and has played hundreds of gigs since. Since 2025 we've been recording new original songs.</p>
-            <p>Our sound is acoustic folk and bluegrass with 3-part harmonies, mandolin and fiddle: bluegrass, western swing, acoustic blues, country and old time. The songs tell the stories of Western Mass towns and people, local heroes like firefighters, police recruits and food banks, land conservation, the Quabbin Valley, NASA and science, and the holidays.</p>
-            <p>Adam Sweet plays fiddle and mandolin and writes all the songs. A Granby songwriter, fiddler and mandolinist, he has played violin since 1962, mandolin since 1980, and written songs since 1985. He studied ethnomusicology at Hampshire College and has toured and taught in Ireland, England, France, Belgium, Germany, Austria, Switzerland, Egypt, South Korea, China and Canada. In November 2026 MassLive featured him in "Granby fiddler turns forgotten Western Massachusetts heroes into songs."</p>
-          </div>
-        </section>
-
-        <section class="section" id="day" data-nav="Your event">
-          <div class="head">
-            <p class="head__eyebrow">For your event</p>
-            <h2>Music for wedding dinners, receptions, parties and dances.</h2>
-          </div>
-          <div class="cards">
-            <div>
-              <h3>Wedding dinners and receptions</h3>
-              <p>Easy bluegrass and country through dinner, then a reception your guests can dance to: a first dance, a family favorite, western swing. For the ceremony itself, we can send a smaller group, such as fiddle and guitar.</p>
-            </div>
-            <div>
-              <h3>Parties, cookouts and pig roasts</h3>
-              <p>Driving banjo tunes, fiddle breakdowns and western swing to get a backyard going.</p>
-            </div>
-            <div>
-              <h3>Barn dances and square dances</h3>
-              <p>We bring our own caller for barn dances, square dances, contradances and quadrilles, so nobody needs to know the steps. We also play festivals and concerts.</p>
-            </div>
-          </div>
-          <p class="fineprint x-gap">We play anywhere in the Northeast, and farther if you can get us there: we've played weddings in Bar Harbor, Maine, Niagara, New York, and Belize. Tell us what you're planning and we'll shape the music around it.</p>
-        </section>
 
         <section class="section" id="listen" data-nav="Listen">
           <div class="head">
-            <p class="head__eyebrow">Listen</p>
-            <h2>Three recordings to start with.</h2>
+            <p class="head__eyebrow">Listen &amp; buy</p>
+            <h2>Two albums from the band's roots.</h2>
+            <p class="head__sub">Recorded by The Americana Project's core players under the band's earlier names. Press play on any track for a one-minute preview; every track is $4 at Sweet Music Studio.</p>
           </div>
+          <div class="x-albs">
+            <article class="x-alb">
+              <a href="albums/#white-water"><img src="albums/covers/white-water.jpg" alt="White Water album cover" loading="lazy" /></a>
+              <div class="x-alb__body">
+                <p class="x-alb__when">Swift River · 1997–1998 · 8 tracks</p>
+                <h3>White Water</h3>
+                <p>The Americana Project's all-original bluegrass lineup of the late 1990s, with Adam Sweet mostly on mandolin. Eight original songs and instrumentals, from the rainy-road homesickness of Hard Cold Rain to the bright dash of Squirrel's Run.</p>
+                <div class="links">
+                  <a class="btn" href="albums/#white-water">Hear previews</a>
+                  <a class="btn" href="https://sweetmusicstudio.com/catalog.html#white-water" target="_blank" rel="noopener">Buy</a>
+                  <a class="btn" href="https://sweetmusicstudio.com/catalog.html#gift-white-water" target="_blank" rel="noopener">Give as a gift</a>
+                </div>
+              </div>
+            </article>
+            <article class="x-alb">
+              <a href="albums/#just-such-a-night"><img src="albums/covers/just-such-a-night.jpg" alt="Just Such A Night album cover" loading="lazy" /></a>
+              <div class="x-alb__body">
+                <p class="x-alb__when">Maple Ridge · 1989–2001 · 10 tracks</p>
+                <h3>Just Such A Night</h3>
+                <p>The Americana Project's roots: the Western Massachusetts band that played parties, festivals and fairs for more than a decade. Ten tracks of bluegrass, fiddle tunes and old favorites, with Adam Sweet on fiddle and mandolin.</p>
+                <div class="links">
+                  <a class="btn" href="albums/#just-such-a-night">Hear previews</a>
+                  <a class="btn" href="https://sweetmusicstudio.com/catalog.html#colleen-malone" target="_blank" rel="noopener">Buy</a>
+                  <a class="btn" href="https://sweetmusicstudio.com/catalog.html#gift-colleen-malone" target="_blank" rel="noopener">Give as a gift</a>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <h3 class="x-sub">New songs: three to start with</h3>
           <div class="x-tracks">
             <article class="x-track">
               <img src="sc-little-food-bank.jpg" alt="Little Food Bank artwork" loading="lazy" />
               <div class="x-track__body">
                 <h3>Little Food Bank</h3>
                 <div class="links">
-                  <a class="btn" href="https://soundcloud.com/americanaproject/little-food-bank" target="_blank" rel="noopener">Listen</a>
+                  <a class="btn" href="songs/#little-food-bank">Listen</a>
                   <a class="btn" href="https://sweetmusicstudio.com/catalog.html#little-food-bank" target="_blank" rel="noopener">Buy</a>
                 </div>
               </div>
@@ -138,7 +148,7 @@
               <div class="x-track__body">
                 <h3>Red Fire Farm Renewal</h3>
                 <div class="links">
-                  <a class="btn" href="https://soundcloud.com/americanaproject/red-fire-farm-renewal" target="_blank" rel="noopener">Listen</a>
+                  <a class="btn" href="songs/#red-fire-farm-renewal">Listen</a>
                   <a class="btn" href="https://sweetmusicstudio.com/catalog.html#red-fire-farm-renewal" target="_blank" rel="noopener">Buy</a>
                 </div>
               </div>
@@ -148,7 +158,7 @@
               <div class="x-track__body">
                 <h3>Northern Lights</h3>
                 <div class="links">
-                  <a class="btn" href="https://soundcloud.com/americanaproject/northern-lights" target="_blank" rel="noopener">Listen</a>
+                  <a class="btn" href="songs/#northern-lights">Listen</a>
                   <a class="btn" href="https://sweetmusicstudio.com/catalog.html#northern-lights" target="_blank" rel="noopener">Buy</a>
                 </div>
               </div>
@@ -158,9 +168,23 @@
             <a class="btn" href="songs/">All our songs</a>
             <a class="btn" href="albums/">Albums</a>
             <a class="btn" href="https://sweetmusicstudio.com/albums.html" target="_blank" rel="noopener">Albums at Sweet Music Studio</a>
-            <a class="btn" href="https://soundcloud.com/americanaproject" target="_blank" rel="noopener">SoundCloud</a>
             <a class="btn" href="https://sweetmusicstudio.com/songs" target="_blank" rel="noopener">Studio catalog</a>
-            <a class="btn" href="https://linktr.ee/americanaproject" target="_blank" rel="noopener">Linktree</a>
+            <a class="btn" href="https://soundcloud.com/americanaproject" target="_blank" rel="noopener">SoundCloud</a>
+          </div>
+        </section>
+
+        <section class="section" id="about" data-nav="About">
+          <div class="head">
+            <p class="head__eyebrow">About the band</p>
+            <h2>Songs about Western Mass towns, people and stories.</h2>
+          </div>
+          <div class="prose">
+            <p>The Americana Project is Adam Sweet's acoustic bluegrass and country band from Granby, Massachusetts, serving western Massachusetts since 2000. The band grew out of Maple Ridge Bluegrass, Adam's band from 1989 to 2001, and has played hundreds of gigs since. Since 2025 we've been recording new original songs.</p>
+            <p>Our sound is acoustic folk and bluegrass with 3-part harmonies, mandolin and fiddle: bluegrass, western swing, acoustic blues, country and old time. The songs tell the stories of Western Mass towns and people, local heroes like firefighters, police recruits and food banks, land conservation, the Quabbin Valley, NASA and science, and the holidays.</p>
+            <p>Adam Sweet plays fiddle and mandolin and writes all the songs. A Granby songwriter, fiddler and mandolinist, he has played violin since 1962, mandolin since 1980, and written songs since 1985. He studied ethnomusicology at Hampshire College and has toured and taught in Ireland, England, France, Belgium, Germany, Austria, Switzerland, Egypt, South Korea, China and Canada. In November 2026 MassLive featured him in "Granby fiddler turns forgotten Western Massachusetts heroes into songs."</p>
+          </div>
+          <div class="links x-gap">
+            <a class="btn" href="songs/">Hear the songs</a>
           </div>
         </section>
 
@@ -185,142 +209,42 @@
           </div>
         </section>
 
-        <section class="section" id="rates" data-nav="Rates">
+        <section class="section" id="live" data-nav="Live music">
           <div class="head">
-            <p class="head__eyebrow">Rates and booking</p>
-            <h2>Simple pricing: $150 per musician, per hour.</h2>
-            <p class="head__sub">Choose the size of band that suits your event. One hour minimum.</p>
+            <p class="head__eyebrow">Live music</p>
+            <h2>We take a limited number of bookings.</h2>
+            <p class="head__sub">Ask at <a class="link" href="mailto:americanaproject@mm.st?subject=Live%20music%20inquiry">americanaproject@mm.st</a>, or find a band on the SMS Booking directory. Bluegrass or Americana band yourself? <a class="link" href="bands/">Get the gigs we can't take.</a></p>
           </div>
-          <div class="pair">
-            <div class="table-wrap">
-              <table>
-                <thead>
-                  <tr>
-                    <th scope="col">Band</th>
-                    <th scope="col">Musicians</th>
-                    <th scope="col">Per hour</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  <tr>
-                    <th scope="row">Duo</th>
-                    <td>2</td>
-                    <td class="num">$300</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Trio</th>
-                    <td>3</td>
-                    <td class="num">$450</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Quartet</th>
-                    <td>4</td>
-                    <td class="num">$600</td>
-                  </tr>
-                  <tr>
-                    <th scope="row">Travel and expenses <small>Venues more than 50 miles from Granby, MA (01033)</small></th>
-                    <td class="muted">Flat fee</td>
-                    <td class="num">$200</td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-            <div class="breakdown">
-              <dl>
-                <div class="row"><dt>Duo, 1 hour <small>$300 + $200 travel</small></dt><dd>$500</dd></div>
-                <div class="row"><dt>Duo, 2 hours <small>$600 + $200 travel</small></dt><dd>$800</dd></div>
-                <div class="row"><dt>Duo, 3 hours <small>$900 + $200 travel</small></dt><dd>$1,100</dd></div>
-              </dl>
-              <p class="fineprint">Travel stays $200 however long we play.</p>
-            </div>
+          <div class="links">
+            <a class="btn" href="mailto:americanaproject@mm.st?subject=Live%20music%20inquiry">Email americanaproject@mm.st</a>
+            <a class="btn" href="https://sweetmusicstudio.com/booking" target="_blank" rel="noopener">SMS Booking directory</a>
+            <a class="btn" href="bands/">For bands</a>
           </div>
-
-          <h3 class="x-sub">Your own wedding album</h3>
-          <div class="prose"><p>Want something to keep? We can make your own wedding album: a CD of songs from your day, recorded and produced at Sweet Music Studio, with a photo of the two of you on the cover and more of your wedding pictures inside. Custom albums are an add-on; just ask us for pricing.</p></div>
-
-          <h3 class="x-sub">How a 3-hour booking works</h3>
-          <div class="prose"><p>We play in sets rather than straight through, with a short break between each.</p></div>
-          <ol class="timeline x-gap">
-            <li>
-              <p class="timeline__when">Set 1</p>
-              <div class="timeline__what">Cocktail hour or opening set, then a break.</div>
-            </li>
-            <li>
-              <p class="timeline__when">Set 2</p>
-              <div class="timeline__what">Dinner, then a break.</div>
-            </li>
-            <li>
-              <p class="timeline__when">Set 3</p>
-              <div class="timeline__what">Reception and dancing.</div>
-            </li>
-          </ol>
-
-          <h3 class="x-sub">How much notice we need</h3>
-          <div class="cards">
-            <div>
-              <h3>3 months or more</h3>
-              <p>Time for us to learn new pieces you request: a first dance, a processional, a family favorite.</p>
-            </div>
-            <div>
-              <h3>2 weeks or more</h3>
-              <p>Usually possible, if you're happy choosing from our repertoire.</p>
-            </div>
-            <div>
-              <h3>Last minute</h3>
-              <p>Band cancelled on you? We can often still help, at a higher rate. Just email us.</p>
-            </div>
-          </div>
-
-          <h3 class="x-sub">Booking terms</h3>
-          <div class="cards">
-            <div>
-              <h3>50% deposit</h3>
-              <p>Paid when you book, to hold your date.</p>
-            </div>
-            <div>
-              <h3>Balance on arrival</h3>
-              <p>Paid when we arrive, before we play. Celebrations run long after the music ends, and nobody wants to chase the hosts mid-party.</p>
-            </div>
-            <div>
-              <h3>A meal for the musicians</h3>
-              <p>A full meal, the same one your guests get, before the music starts.</p>
-            </div>
-          </div>
-
-          <div class="links x-gap">
-            <a class="btn" href="mailto:americanaproject@mm.st?subject=Booking%20inquiry">Email us your date and venue</a>
-          </div>
-        </section>
-
-        <section class="section" id="contact" data-nav="Contact">
-          <div class="head">
-            <p class="head__eyebrow">Check your date</p>
-            <h2>Tell us your date, venue and what you have in mind, and we'll get back to you.</h2>
-            <p class="head__sub">Based in Granby, MA, serving western Massachusetts since 2000, and playing anywhere in the Northeast.</p>
-          </div>
-          <aside class="callout" aria-label="Get in touch">
-            <p class="callout__head">Get in touch</p>
-            <p class="callout__lead">Email us at <strong>americanaproject@mm.st</strong>.</p>
-            <a class="btn" href="mailto:americanaproject@mm.st?subject=Booking%20inquiry">Email americanaproject@mm.st</a>
-          </aside>
         </section>
       </main>
       <footer class="foot">
         <p class="x-foot-brand">
           <img class="x-foot-logo" src="americana-logo-128.png" alt="" width="64" height="64" loading="lazy" />
           The Americana Project · Granby, MA ·
-          <a class="link" href="songs/">Songs</a> ·
           <a class="link" href="albums/">Albums</a> ·
-          <a class="link" href="https://soundcloud.com/americanaproject" target="_blank" rel="noopener">SoundCloud</a> ·
-          <a class="link" href="https://linktr.ee/americanaproject" target="_blank" rel="noopener">Linktree</a> ·
-          <a class="link" href="https://sweetmusicstudio.com" target="_blank" rel="noopener">Sweet Music Studio</a>
+          <a class="link" href="songs/">Songs</a> ·
+          <a class="link" href="https://sweetmusicstudio.com/catalog.html" target="_blank" rel="noopener">Buy at Sweet Music Studio</a> ·
+          <a class="link" href="bands/">For Bands</a> ·
+          <a class="link" href="https://soundcloud.com/americanaproject" target="_blank" rel="noopener">SoundCloud</a>
         </p>
         <nav aria-label="Back to sections" data-auto></nav>
       </footer>
     </div>
     <script src="hark.js"></script>
     <script>
-      document.addEventListener("DOMContentLoaded", function () { document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) { n.insertAdjacentHTML("beforeend", '<a href="songs/">Songs</a><a href="albums/">Albums</a>'); }); });
+      document.addEventListener("DOMContentLoaded", function () {
+        var extra = '<a href="albums/">Albums</a><a href="songs/">Songs</a>';
+        document.querySelectorAll("header.nav .seg, .foot nav[data-auto]").forEach(function (n) {
+          var first = n.querySelector('a[data-for="listen"]');
+          if (first) first.insertAdjacentHTML("afterend", extra); else n.insertAdjacentHTML("beforeend", extra);
+          n.insertAdjacentHTML("beforeend", '<a href="bands/">For Bands</a>');
+        });
+      });
     </script>
   </body>
 </html>
